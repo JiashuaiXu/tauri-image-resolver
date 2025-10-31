@@ -1,0 +1,14 @@
+
+# Don't index SpecStory auto-save files, but allow explicit context inclusion via @ references
+.specstory/**
+# .gitignore
+node_modules/
+src-tauri/target/
+src-tauri/.cargo/
+dist/
+build/
+*.log
+.specstory/
+.cursorindexingignore
+.env.local
+.env
